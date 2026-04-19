@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-FullScreenPass.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Intermediate/Build/Win64/x64/finalprojectEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/Module.FullScreenPass.cpp.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/FullScreenPassLog.cpp.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/FullScreenPassModule.cpp.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/FullScreenPassSceneViewExtension.cpp.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/FullScreenPassShaders.cpp.obj"
+"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/Default.rc2.res"
+/OUT:"C:/Users/Alex/Documents/Unreal Projects/finalproject/Plugins/FullScreenPass/Intermediate/Build/Win64/x64/UnrealEditor/Development/FullScreenPass/UnrealEditor-FullScreenPass.lib"

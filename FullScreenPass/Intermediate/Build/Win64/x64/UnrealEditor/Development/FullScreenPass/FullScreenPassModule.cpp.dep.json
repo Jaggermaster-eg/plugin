@@ -1,0 +1,29 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\source\\fullscreenpass\\private\\fullscreenpassmodule.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\alex\\documents\\unreal projects\\finalproject\\intermediate\\build\\win64\\x64\\finalprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fullscreenpass\\definitions.fullscreenpass.h",
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\source\\fullscreenpass\\public\\fullscreenpassmodule.h",
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\source\\fullscreenpass\\public\\fullscreenpasssceneviewextension.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\engine\\public\\sceneviewextension.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\engine\\public\\sceneviewextensioncontext.h",
+            "c:\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\sceneviewextensioncontext.generated.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\engine\\public\\scenetexturesconfig.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\rendercore\\public\\gbufferinfo.h",
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\source\\fullscreenpass\\public\\fullscreenpasslog.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\interfaces\\ipluginmanager.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\plugindescriptor.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\custombuildsteps.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\localizationdescriptor.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\moduledescriptor.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\plugindisalloweddescriptor.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\pluginreferencedescriptor.h",
+            "c:\\ue_5.7\\engine\\source\\runtime\\projects\\public\\versescope.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

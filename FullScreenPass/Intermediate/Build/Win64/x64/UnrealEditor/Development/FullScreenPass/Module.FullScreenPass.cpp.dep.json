@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fullscreenpass\\module.fullscreenpass.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\alex\\documents\\unreal projects\\finalproject\\intermediate\\build\\win64\\x64\\finalprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fullscreenpass\\definitions.fullscreenpass.h",
+            "c:\\users\\alex\\documents\\unreal projects\\finalproject\\plugins\\fullscreenpass\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fullscreenpass\\permoduleinline.gen.cpp",
+            "c:\\ue_5.7\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

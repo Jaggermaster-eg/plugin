@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.FullScreenPass.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"FullScreenPassLog.cpp.obj",
+			"FullScreenPassModule.cpp.obj",
+			"FullScreenPassSceneViewExtension.cpp.obj",
+			"FullScreenPassShaders.cpp.obj"
+		]
+	}
+}

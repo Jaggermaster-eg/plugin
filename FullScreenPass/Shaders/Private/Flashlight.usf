@@ -1,0 +1,46 @@
+// Flashlight.usf
+// Ported from luluco250/FXShaders Flashlight.fx
+// Original: ReShade radial flashlight effect
+
+#include "/Engine/Public/Platform.ush"
+
+
+
+Texture2D    SceneColorTexture;
+SamplerState SceneColorSampler;
+
+// ---------- Vertex Shader ----------
+// Рисует один большой треугольник на весь экран (3 вершины, без VB)
+void FlashlightVS(
+    in  uint   VertexId : SV_VertexID,
+    out float4 OutPos   : SV_POSITION,
+    out float2 OutUV    : TEXCOORD0)
+{
+    // Стандартный «fullscreen triangle» трюк:
+    // VertexId 0 -> UV (0,0), VertexId 1 -> UV (2,0), VertexId 2 -> UV (0,2)
+    OutUV  = float2((VertexId << 1) & 2, VertexId & 2);
+    OutPos = float4(OutUV * float2(2.0, -2.0) + float2(-1.0, 1.0), 0.0, 1.0);
+}
+
+// ---------- Pixel Shader ----------
+float4 FlashlightPS(
+    in float4 SvPos : SV_POSITION,
+    in float2 UV    : TEXCOORD0) : SV_Target
+{
+
+    // Расстояние от центра экрана в пикселях
+    float2 ScreenPos = UV * uResolution;
+    float2 Center    = uResolution * 0.5;
+    float  Dist      = length(ScreenPos - Center);
+
+    // Квадратичное затухание (imitation inverse-square law)
+    float Halo = saturate(1.0 - (Dist / uSize));
+    Halo = Halo * Halo;
+    Halo *= uBrightness * 0.1;  // default 10.0 -> множитель ~1.0
+
+    // Окрашиваем светом и умножаем на цвет сцены
+    float3 Light      = uColor * Halo;
+    float3 FinalColor = SceneColor.rgb * max(Light, 0.04); // небольшой ambient
+
+    return float4(FinalColor, SceneColor.a);
+}
