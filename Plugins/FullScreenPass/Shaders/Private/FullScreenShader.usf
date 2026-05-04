@@ -1,0 +1,48 @@
+
+#include "/Engine/Private/Common.ush"
+#include "/Engine/Private/SceneTexturesCommon.ush"
+
+
+float Strenght;
+
+// ---------- Параметры из C++ ----------
+float   uBrightness;   // яркость, default = 10.0
+float   uSize;         // радиус в пикселях, default = 420.0
+float3  uColor;        // цвет, default = (1, 0.902, 0.784) тёплый белый
+float2  uResolution;   // размер viewport в пикселях
+
+
+
+void MainVS(
+	in float4 InPosition : ATTRIBUTE0,
+	in float2 InTexCoord : ATTRIBUTE1,
+	out noperspective float4 OutUVAndScreenPos : TEXCOORD0,
+	out float4 OutPosition : SV_POSITION)
+{
+	DrawRectangle(InPosition, InTexCoord, OutPosition, OutUVAndScreenPos);
+}
+
+
+
+float4 MainPS(
+	noperspective float4 UVAndScreenPos : TEXCOORD0
+	) : SV_Target0
+{
+	float2 uv = UVAndScreenPos.xy;
+	float3 SceneColor = CalcSceneColor(uv);
+    float2 ScreenPos = uv * uResolution;
+	
+    float2 Center    = uResolution * 0.5;
+    float  Dist      = length(ScreenPos - Center);
+
+    // Квадратичное затухание (imitation inverse-square law)
+    float Halo = saturate(1.0 - (Dist / uSize));
+    Halo = Halo * Halo;
+    Halo *= uBrightness * 0.1;  // default 10.0 -> множитель ~1.0
+
+    // Окрашиваем светом и умножаем на цвет сцены
+    float3 Light      = uColor * Halo;
+    float3 FinalColor = SceneColor.rgb * max(Light, 0.04); // небольшой ambient
+
+    return float4(FinalColor, 1);
+}
